@@ -11,8 +11,8 @@
 #define XEUS_SQL_CONFIG_HPP
 
 // Project version
-#define XSQL_VERSION_MAJOR 0
-#define XSQL_VERSION_MINOR 5
+#define XSQL_VERSION_MAJOR 1
+#define XSQL_VERSION_MINOR 0
 #define XSQL_VERSION_PATCH 0
 
 // Composing the version string from major, minor and patch
